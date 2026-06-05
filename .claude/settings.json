@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "me-housing-permits": {
+      "command": "python",
+      "args": ["server.py"],
+      "cwd": "/workspaces/coffee-code/me-housing-permits"
+    }
+  }
+}
